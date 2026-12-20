@@ -1,0 +1,48 @@
+portal_parameter:
+  name: Hargassner portal parameter
+  description: List, inspect or apply a confirmed change to a parameter exposed by the Hargassner Connect portal.
+  fields:
+    action:
+      name: Action
+      required: true
+      selector:
+        select:
+          options:
+            - list
+            - detail
+            - update
+    device:
+      name: Device ID
+      description: Device identifier returned by the list action.
+      selector:
+        text:
+    id:
+      name: Parameter ID
+      description: Parameter identifier returned by the list action.
+      selector:
+        text:
+    tab:
+      name: Parameter group
+      description: Group returned by the list action.
+      selector:
+        select:
+          options:
+            - customer
+            - setup
+            - heating_curve
+    etag:
+      name: Revision
+      description: Current ETag returned by the detail action. Required for updates.
+      selector:
+        text:
+    value:
+      name: Parameter value
+      description: Parameter payload in the format expected by its type.
+      selector:
+        object:
+    confirmed:
+      name: Confirm change
+      description: Explicitly authorize this update.
+      default: false
+      selector:
+        boolean:
