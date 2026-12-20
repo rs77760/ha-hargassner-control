@@ -1,3 +1,7 @@
+# 0.1.4
+
+- Préparation de la publication Marketplace, métadonnées et contrôles automatisés.
+
 # 0.1.3+local.1
 
 - Ajout des mesures de chaudière, du tampon et des circuits disponibles côté cloud.
