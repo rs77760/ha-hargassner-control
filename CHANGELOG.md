@@ -1,0 +1,8 @@
+# 0.1.3+local.1
+
+- Ajout des mesures de chaudière, du tampon et des circuits disponibles côté cloud.
+- Synchronisation réglable et diagnostic de la connexion.
+- Lecture et modification confirmée des paramètres du portail.
+- Cartes facultatives de réglage et de mesures.
+
+Base : version 0.1.3 du projet de Ronald Knirzinger.
