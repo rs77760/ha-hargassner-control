@@ -1,3 +1,8 @@
+# 0.1.5
+
+- Rétablissement des visuels de marque dans Home Assistant et le Marketplace.
+- Restored product brand images in Home Assistant and the Marketplace.
+
 # 0.1.4
 
 - Préparation de la publication Marketplace, métadonnées et contrôles automatisés.
